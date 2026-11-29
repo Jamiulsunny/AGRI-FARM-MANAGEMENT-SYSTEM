@@ -9,7 +9,7 @@ Enterprise livestock management platform designed for commercial dairy and lives
 ### Prerequisites
 - [Node.js](https://nodejs.org/) (Version 18.0.0 or later recommended)
 - Modern web browser (Chrome, Edge, Safari, Firefox)
-
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------
 ### Installation & Execution
 ```bash
 # 1. Install dependencies
